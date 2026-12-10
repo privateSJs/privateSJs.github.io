@@ -41,25 +41,25 @@
   "afterHours": {
     "eyebrow": "Po godzinach",
     "title": "Po pracy.",
-    "lead": "Po pracy gram w piłkę i siedzę nad swoimi projektami. Do tego sporo oglądam i słucham o AI.",
+    "lead": "Czas po pracy dzielę między boisko, własne projekty i naukę nowych rzeczy, ostatnio głównie z obszaru AI.",
     "football": {
       "title": "Piłka nożna",
-      "lead": "Gram od dziecka i to już bardziej nawyk niż hobby. Jak robię przerwę, od razu to czuję: przybieram na wadze, spada mi odporność, jestem sztywny. Więc gram w klubie, w lidze firmowej, w szóstkach, a zimą na hali.",
+      "lead": "Piłka nożna jest ze mną od dziecka. Dziś gram w kilku ligach jednocześnie, bo regularny ruch to stała część mojego tygodnia. Bez niego po prostu nie czuję się sobą.",
       "teams": [
         {
           "name": "MKS Radymno",
           "note": "mój klub",
-          "url": ""
+          "url": "https://pilkalokalna.pl/player/stysial-jaroslaw/"
         },
         {
           "name": "Biznes liga Somfy",
           "note": "w drużynie firmowej",
-          "url": ""
+          "url": "https://www.biznesliga.com.pl/players/055e8ed0-e32e-51e2-9d7d-ce48a6f96cef/97c9d0ee-cb34-5646-9104-45996a282372"
         },
         {
-          "name": "NAFL",
+          "name": "FLS Kraków",
           "note": "liga szóstek",
-          "url": ""
+          "url": "https://rozgrywki.krakow.liga-fls.pl/menu-ligowe/liga-c/wiosna-2026/zespoly/chlopaki-z-barakow/zawodnicy/jaroslaw-stysial"
         },
         {
           "name": "Piłka halowa",
@@ -77,11 +77,11 @@
     },
     "ai": {
       "title": "AI",
-      "lead": "Jaram się AI. Na co dzień przyspiesza mi pracę, a po pracy oglądam filmy i słucham podcastów o tym, dokąd to wszystko idzie.",
+      "lead": "AI to narzędzie, z którego korzystam na co dzień. Pomaga mi szybciej projektować, pisać kod i dokumentację. Uważnie śledzę, w którą stronę rozwija się ta technologia, bo wiem, że mocno zmieni sposób, w jaki pracujemy.",
       "points": [
-        "Chodzę na spotkania społeczności AI.",
-        "W pracy buduję agenta, który pisze testy.",
-        "Wydaje mi się, że to mocno zmieni świat, więc wolę być w środku tej zmiany."
+        "Pracuję z asystentami AI przy kodzie, architekturze i dokumentacji.",
+        "Buduję agenta AI, który tworzy testy automatyczne.",
+        "Chodzę na spotkania społeczności AI i słucham branżowych podcastów."
       ]
     }
   },
