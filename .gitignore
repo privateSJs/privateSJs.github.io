@@ -22,3 +22,6 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Raw photos and videos waiting to be resized. Only the processed copies in public/ get committed.
+media-inbox/

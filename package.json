@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && node scripts/copy-404.mjs",
     "preview": "vite preview",
     "lint": "oxlint",
     "format": "oxfmt",
@@ -52,5 +52,6 @@
     "typescript": "~7.0.2",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
-  }
+  },
+  "packageManager": "pnpm@12.29.0"
 }

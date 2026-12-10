@@ -22,6 +22,8 @@ void i18n
     // Remember the visitor's choice; otherwise follow the browser language.
     detection: { order: ["localStorage", "navigator"], caches: ["localStorage"] },
     interpolation: { escapeValue: false },
+    // An empty string in the locale files means "nothing to show yet", not a missing key.
+    returnEmptyString: true,
   });
 
 i18n.on("languageChanged", (language) => {

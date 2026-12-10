@@ -6,7 +6,12 @@ import "./app/i18n.ts";
 import "./app/styles.css";
 import { routeTree } from "./routeTree.gen.ts";
 
-const router = createRouter({ routeTree });
+const router = createRouter({
+  routeTree,
+  // Animated page changes through the browser's View Transitions API (see styles.css).
+  defaultViewTransition: true,
+  scrollRestoration: true,
+});
 
 declare module "@tanstack/react-router" {
   interface Register {

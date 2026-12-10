@@ -32,6 +32,7 @@
 ### Task 1: Shell – routes, navigation, page transitions
 
 **Files:**
+
 - Modify: `src/main.tsx` (router `defaultViewTransition: true`, `scrollRestoration: true`)
 - Modify: `src/routes/__root.tsx`, `src/components/layout/Header.tsx`, `src/app/styles.css` (view-transition CSS)
 - Create: `src/components/layout/MobileMenu.tsx`, `src/content/navigation.ts`
@@ -41,6 +42,7 @@
 - Test: `src/components/layout/Header.test.tsx`
 
 **Interfaces:**
+
 - Produces: `NAV_ITEMS: { to: "/" | "/about" | "/after-hours" | "/portfolio" | "/contact"; labelKey: NavKey }[]` in `src/content/navigation.ts`.
 
 - [ ] Test: Header renders one link per `NAV_ITEMS` entry with the right `href`; active link has `aria-current="page"`.
@@ -51,11 +53,13 @@
 ### Task 2: PCB animation
 
 **Files:**
+
 - Create: `src/features/pcb/board.ts` (pure geometry), `src/features/pcb/board.test.ts`
 - Create: `src/features/pcb/components/PcbCanvas.tsx`
 - Create: `src/features/pcb/index.ts`
 
 **Interfaces:**
+
 - Produces: `generateBoard(options: { width: number; height: number; seed: number; grid: number }): Board`; `type Board = { traces: Trace[] }`; `type Trace = { points: Point[]; length: number; accent: "signal" | "human" }`; `pointAlong(trace: Trace, progress: number): Point`; `<PcbCanvas className?: string />`.
 
 - [ ] Tests: same seed → identical board; every point inside `[0,width]×[0,height]`; every segment is horizontal, vertical or 45°; `pointAlong(trace, 0)` is the first point and `pointAlong(trace, 1)` the last.
