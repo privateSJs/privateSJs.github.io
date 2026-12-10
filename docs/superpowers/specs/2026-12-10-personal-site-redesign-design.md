@@ -38,11 +38,11 @@ Success: someone opens the site, plays with the start screen, clicks around, and
 
 ## Approaches considered
 
-| | Approach | Trade-off |
-| --- | --- | --- |
+|                | Approach                                                                                     | Trade-off                                                                          |
+| -------------- | -------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
 | **A – chosen** | Separate pages with animated transitions + a custom canvas "PCB" animation on the start page | Light and fast; the PCB animation is custom code (also a nice piece to learn from) |
-| B | One long page with scroll effects | Impressive, but it's the "scrolling CV" shape we're moving away from |
-| C | 3D scene (Three.js) | Biggest wow, but heavy on phones and a lot of work before content shows up |
+| B              | One long page with scroll effects                                                            | Impressive, but it's the "scrolling CV" shape we're moving away from               |
+| C              | 3D scene (Three.js)                                                                          | Biggest wow, but heavy on phones and a lot of work before content shows up         |
 
 Jarek picked **A**, and asked to also see **C** on a separate test page to compare.
 
@@ -50,24 +50,24 @@ Jarek picked **A**, and asked to also see **C** on a separate test page to compa
 
 ### Pages
 
-| Path | Page | Content |
-| --- | --- | --- |
-| `/` | Start | Full-screen PCB animation. "Hi, I'm Jarek", one line on who he is, his motto (laziness → problem → opportunity → automation). Buttons to *After hours* and *Contact*. |
-| `/about` | About me | Short story: technical school (telecom, Przemyśl) → Automation & Robotics at Cracow University of Technology → PLCs and robots → railway → validation at Somfy → back to automation on production. Photo slideshow with Milo. |
+| Path           | Page        | Content                                                                                                                                                                                                                                                                                                                   |
+| -------------- | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`            | Start       | Full-screen PCB animation. "Hi, I'm Jarek", one line on who he is, his motto (laziness → problem → opportunity → automation). Buttons to _After hours_ and _Contact_.                                                                                                                                                     |
+| `/about`       | About me    | Short story: technical school (telecom, Przemyśl) → Automation & Robotics at Cracow University of Technology → PLCs and robots → railway → validation at Somfy → back to automation on production. Photo slideshow with Milo.                                                                                             |
 | `/after-hours` | After hours | **The main page.** Three blocks: **Football** (MKS Radymno, Somfy business league, NAFL six-a-side, indoor), **Workshop** (project cards: title + status, description optional), **AI** (community meetups, films, podcasts; he believes it will change the world and wants to be part of it; it speeds up his own work). |
-| `/portfolio` | Portfolio | Animated timeline of jobs and education, certificates, toolbox. |
-| `/contact` | Contact | The existing Web3Forms form + LinkedIn / GitHub. |
-| `/lab/3d` | 3D test | Throwaway spike for approach C. Not linked from the menu. Removed or promoted after the comparison. |
+| `/portfolio`   | Portfolio   | Animated timeline of jobs and education, certificates, toolbox.                                                                                                                                                                                                                                                           |
+| `/contact`     | Contact     | The existing Web3Forms form + LinkedIn / GitHub.                                                                                                                                                                                                                                                                          |
+| `/lab/3d`      | 3D test     | Throwaway spike for approach C. Not linked from the menu. Removed or promoted after the comparison.                                                                                                                                                                                                                       |
 
 ### Workshop projects at launch
 
-| Project | Status |
-| --- | --- |
-| Home Assistant – automating my home | In progress |
-| MCP server for TIA Portal (TIA Openness) – automating Siemens projects | Planned |
-| pytest framework for PLC code without hardware – faster commissioning | Planned |
-| home-lab SDK | Planned |
-| Levitating lamp | Planned |
+| Project                                                                | Status      |
+| ---------------------------------------------------------------------- | ----------- |
+| Home Assistant – automating my home                                    | In progress |
+| MCP server for TIA Portal (TIA Openness) – automating Siemens projects | Planned     |
+| pytest framework for PLC code without hardware – faster commissioning  | Planned     |
+| home-lab SDK                                                           | Planned     |
+| Levitating lamp                                                        | Planned     |
 
 Data lives in `src/content/projects.ts` (id, status, tags, optional links). Titles and optional descriptions live in the locale files.
 
