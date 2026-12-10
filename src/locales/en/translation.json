@@ -1,0 +1,188 @@
+{
+  "nav": {
+    "about": "About",
+    "ai": "How I work",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact",
+    "cta": "Let's talk",
+    "language": "Language"
+  },
+  "hero": {
+    "eyebrow": "Test automation engineer · Kraków, Poland",
+    "titleStart": "I make hardware",
+    "titleAccent": "prove it works.",
+    "lead": "I build Python test frameworks that check real devices – motors, controllers, radio protocols – before they reach a customer. I work with AI agents every day, and I'm open about it: they help me move fast, I make sure the result is right.",
+    "primaryCta": "Work with me",
+    "secondaryCta": "See my projects",
+    "stats": [
+      { "value": "4+", "label": "years in automation" },
+      { "value": "MSc", "label": "Automation & Robotics" },
+      { "value": "ISTQB", "label": "certified tester" },
+      { "value": "AI", "label": "in my daily workflow" }
+    ]
+  },
+  "terminal": {
+    "title": "claude-code · validation-framework",
+    "lines": [
+      { "kind": "prompt", "text": "Add a stall-current test for the tubular motor" },
+      { "kind": "ai", "text": "Reading sdk/domain/motor.py and bench config…" },
+      { "kind": "ai", "text": "Plan: 1 fixture, 1 test, limits from config/bench.yaml" },
+      { "kind": "human", "text": "Use the 2 s settle time from the datasheet, not 1 s." },
+      { "kind": "ai", "text": "Updated. Writing the test first, then running it…" },
+      { "kind": "ok", "text": "tests/test_motor_stall.py ✓ 6 passed in 41.2 s" },
+      { "kind": "human", "text": "Verified on the bench. Ship it." }
+    ],
+    "legendHuman": "me",
+    "legendAi": "AI agent"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "An automation engineer who likes things to be clear.",
+    "paragraphs": [
+      "I started with PLCs and industrial robots, moved through electrical design for the railway industry, and today I validate smart home products at Somfy. The common thread: I like taking something that's done by hand and making a machine do it reliably.",
+      "My favourite work sits where software meets hardware. I write the SDK that talks to the device, the framework that tests it, and the docs that explain both – generated straight from the code, so they never go stale.",
+      "I write code that's easy to read. No clever tricks, no layers nobody needs. If you open one of my files, you should see what it does and why."
+    ]
+  },
+  "ai": {
+    "eyebrow": "How I work",
+    "title": "Me and AI agents – each doing what they do best.",
+    "lead": "I don't hide that I use AI. I use it on purpose, with clear rules. The agents write a lot of the code. I decide what gets built, check every result and take responsibility for it.",
+    "steps": [
+      {
+        "owner": "human",
+        "title": "I define the problem",
+        "text": "What are we testing, on which device, and what counts as a pass? This part stays with me."
+      },
+      {
+        "owner": "ai",
+        "title": "Agents plan and draft",
+        "text": "Claude Code turns the goal into a short plan and writes the first version – tests first."
+      },
+      {
+        "owner": "human",
+        "title": "I review and run it on real hardware",
+        "text": "Every change goes through a pull request. I read it, run it on the bench and fix what's off."
+      },
+      {
+        "owner": "ai",
+        "title": "Agents keep it tidy",
+        "text": "Docs, changelog and follow-up refactors – the boring parts get done every time, not just sometimes."
+      }
+    ],
+    "ownerHuman": "Me",
+    "ownerAi": "AI",
+    "note": "This website was built exactly this way – with Claude Code and my own set of rules for it."
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Where I've worked",
+    "items": [
+      {
+        "role": "Software Functional Validation Engineer",
+        "company": "Somfy",
+        "period": "2025 – now",
+        "points": [
+          "I build and maintain Python test automation frameworks for smart home devices.",
+          "I lead validation of tubular motors before they go to market.",
+          "I design automated test scenarios and analyse the results with the product teams."
+        ]
+      },
+      {
+        "role": "Electrical Automation Engineer",
+        "company": "E-Shield",
+        "period": "2024 – 2025",
+        "points": [
+          "I designed electrical and control systems for railway projects.",
+          "I programmed and commissioned PLC control systems."
+        ]
+      },
+      {
+        "role": "Junior Automation Engineer",
+        "company": "ACARS",
+        "period": "2022 – 2024",
+        "points": [
+          "I built industrial automation and process control systems.",
+          "I programmed PLCs and industrial robots."
+        ]
+      }
+    ],
+    "educationTitle": "Education",
+    "education": "MSc in Automation and Robotics – Cracow University of Technology",
+    "certificatesTitle": "Certificates",
+    "certificates": ["ISTQB 4.0 Foundation", "SEP E (up to 1 kV)", "UDT – aerial platforms"]
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Things I've built and things I'm building",
+    "workTitle": "At work",
+    "workNote": "Company projects – I can talk about the approach, not the source code.",
+    "labTitle": "In my lab",
+    "labNote": "Personal projects. Built in the open, with AI agents.",
+    "status": {
+      "done": "Done",
+      "inProgress": "In progress",
+      "planned": "Planned"
+    },
+    "items": {
+      "ioHomecontrol": {
+        "title": "io-homecontrol validation framework",
+        "description": "A Python framework that simulates devices and radio protocols, so tests that used to be manual now run on their own."
+      },
+      "hwSensitivity": {
+        "title": "Hardware sensitivity test automation",
+        "description": "Automated sensitivity measurements on real hardware with Python and pytest – repeatable and fast."
+      },
+      "evbBdd": {
+        "title": "EVB validation framework",
+        "description": "Contributed to a BDD test framework (Python + Behave) used to validate evaluation boards."
+      },
+      "motorValidation": {
+        "title": "Tubular motor validation",
+        "description": "Manual and automated validation of motors before market release. I lead this area."
+      },
+      "homeLabSdk": {
+        "title": "home-lab SDK",
+        "description": "My own SDK for the devices in my home lab: drivers, protocols and device models in clean layers."
+      },
+      "homeAutomation": {
+        "title": "Home automation",
+        "description": "Home Assistant on a thin client, driven by my SDK and AI agents. The goal: a house that runs itself."
+      },
+      "levitatingLamp": {
+        "title": "Levitating lamp",
+        "description": "A lamp that floats in a magnetic field. Electronics, a control loop and a 3D-printed body."
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Toolbox",
+    "title": "What I work with",
+    "groups": {
+      "testing": "Testing & validation",
+      "hardware": "Hardware & automation",
+      "software": "Software",
+      "ai": "AI tooling"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Got a project or a role in mind? Let's talk.",
+    "lead": "I'm happy to help with test automation, hardware validation or Python tooling. My email and phone aren't public – leave your address below and I'll get back to you, usually within a day.",
+    "emailLabel": "Your email",
+    "emailPlaceholder": "you@company.com",
+    "messageLabel": "What's it about? (optional)",
+    "messagePlaceholder": "Hi Jarek, we're looking for someone who…",
+    "submit": "Send",
+    "sending": "Sending…",
+    "success": "Thanks! Your message is on its way. I'll reply to the address you gave me.",
+    "invalidEmail": "That email doesn't look right. Mind checking it?",
+    "error": "Something went wrong and the message didn't go through. Please try again in a moment.",
+    "or": "Or find me here:"
+  },
+  "footer": {
+    "builtWith": "Built with Vite, React and Claude Code.",
+    "rights": "Jarosław Stysiał"
+  }
+}
