@@ -41,25 +41,25 @@
   "afterHours": {
     "eyebrow": "After hours",
     "title": "After work.",
-    "lead": "After work I play football and spend time on my own projects. I also watch and listen to a lot about AI.",
+    "lead": "I split my time after work between the pitch, my own projects and learning new things, lately mostly around AI.",
     "football": {
       "title": "Football",
-      "lead": "I've played since I was a kid, so it's more of a habit than a hobby. When I take a break I feel it straight away: I put on weight, get ill more easily and feel stiff. So I play for my club, in the company league, in six-a-side and indoors in winter.",
+      "lead": "Football has been with me since I was a kid. Today I play in several leagues at once, because regular exercise is a fixed part of my week. Without it I just don't feel like myself.",
       "teams": [
         {
           "name": "MKS Radymno",
           "note": "my club",
-          "url": ""
+          "url": "https://pilkalokalna.pl/player/stysial-jaroslaw/"
         },
         {
           "name": "Somfy business league",
           "note": "with the company team",
-          "url": ""
+          "url": "https://www.biznesliga.com.pl/players/055e8ed0-e32e-51e2-9d7d-ce48a6f96cef/97c9d0ee-cb34-5646-9104-45996a282372"
         },
         {
-          "name": "NAFL",
+          "name": "FLS Kraków",
           "note": "six-a-side league",
-          "url": ""
+          "url": "https://rozgrywki.krakow.liga-fls.pl/menu-ligowe/liga-c/wiosna-2026/zespoly/chlopaki-z-barakow/zawodnicy/jaroslaw-stysial"
         },
         {
           "name": "Indoor football",
@@ -77,11 +77,11 @@
     },
     "ai": {
       "title": "AI",
-      "lead": "I'm really into AI. It speeds up my work every day, and after work I watch videos and listen to podcasts about where it's all going.",
+      "lead": "AI is a tool I use every day. It helps me design, write code and documentation faster. I follow closely where the technology is going, because I know it will change the way we work.",
       "points": [
-        "I go to AI community meetups.",
-        "At work I'm building an agent that writes tests.",
-        "I think it will change the world a lot, so I'd rather be in the middle of that change."
+        "I work with AI assistants on code, architecture and documentation.",
+        "I'm building an AI agent that creates automated tests.",
+        "I go to AI community meetups and listen to industry podcasts."
       ]
     }
   },
