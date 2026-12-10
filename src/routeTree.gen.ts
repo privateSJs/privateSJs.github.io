@@ -10,43 +10,73 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as Lab3dRouteImport } from './routes/lab/3d'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AfterHoursRouteImport } from './routes/after-hours'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as PortfolioRouteImport } from './routes/portfolio'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const Lab3dRoute = Lab3dRouteImport.update({
-  id: '/lab/3d',
-  path: '/lab/3d',
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AfterHoursRoute = AfterHoursRouteImport.update({
+  id: '/after-hours',
+  path: '/after-hours',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PortfolioRoute = PortfolioRouteImport.update({
+  id: '/portfolio',
+  path: '/portfolio',
   getParentRoute: () => rootRouteImport,
 } as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/lab/3d': typeof Lab3dRoute
+  '/about': typeof AboutRoute
+  '/after-hours': typeof AfterHoursRoute
+  '/contact': typeof ContactRoute
+  '/portfolio': typeof PortfolioRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/lab/3d': typeof Lab3dRoute
+  '/about': typeof AboutRoute
+  '/after-hours': typeof AfterHoursRoute
+  '/contact': typeof ContactRoute
+  '/portfolio': typeof PortfolioRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/lab/3d': typeof Lab3dRoute
+  '/about': typeof AboutRoute
+  '/after-hours': typeof AfterHoursRoute
+  '/contact': typeof ContactRoute
+  '/portfolio': typeof PortfolioRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/lab/3d'
+  fullPaths: '/' | '/about' | '/after-hours' | '/contact' | '/portfolio'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/lab/3d'
-  id: '__root__' | '/' | '/lab/3d'
+  to: '/' | '/about' | '/after-hours' | '/contact' | '/portfolio'
+  id: '__root__' | '/' | '/about' | '/after-hours' | '/contact' | '/portfolio'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  Lab3dRoute: typeof Lab3dRoute
+  AboutRoute: typeof AboutRoute
+  AfterHoursRoute: typeof AfterHoursRoute
+  ContactRoute: typeof ContactRoute
+  PortfolioRoute: typeof PortfolioRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -58,11 +88,32 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/lab/3d': {
-      id: '/lab/3d'
-      path: '/lab/3d'
-      fullPath: '/lab/3d'
-      preLoaderRoute: typeof Lab3dRouteImport
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/after-hours': {
+      id: '/after-hours'
+      path: '/after-hours'
+      fullPath: '/after-hours'
+      preLoaderRoute: typeof AfterHoursRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/portfolio': {
+      id: '/portfolio'
+      path: '/portfolio'
+      fullPath: '/portfolio'
+      preLoaderRoute: typeof PortfolioRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -70,7 +121,10 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  Lab3dRoute: Lab3dRoute,
+  AboutRoute: AboutRoute,
+  AfterHoursRoute: AfterHoursRoute,
+  ContactRoute: ContactRoute,
+  PortfolioRoute: PortfolioRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

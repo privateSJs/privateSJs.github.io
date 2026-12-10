@@ -1,179 +1,214 @@
 {
   "nav": {
+    "home": "Start",
     "about": "O mnie",
-    "ai": "Jak pracuję",
-    "experience": "Doświadczenie",
-    "projects": "Projekty",
+    "afterHours": "Po godzinach",
+    "portfolio": "Portfolio",
     "contact": "Kontakt",
-    "cta": "Porozmawiajmy",
-    "language": "Język"
+    "cta": "Napisz do mnie",
+    "language": "Język",
+    "openMenu": "Otwórz menu",
+    "closeMenu": "Zamknij menu"
   },
-  "hero": {
-    "eyebrow": "Inżynier automatyzacji testów · Kraków",
-    "titleStart": "Sprawiam, że sprzęt",
-    "titleAccent": "udowadnia, że działa.",
-    "lead": "Buduję w Pythonie frameworki, które testują prawdziwe urządzenia – silniki, sterowniki, protokoły radiowe – zanim trafią do klienta. Na co dzień pracuję z agentami AI i mówię o tym otwarcie: oni pomagają mi działać szybko, ja pilnuję, żeby wynik był dobry.",
-    "primaryCta": "Współpracujmy",
-    "secondaryCta": "Zobacz projekty",
-    "stats": [
-      { "value": "4+", "label": "lata w automatyce" },
-      { "value": "mgr inż.", "label": "Automatyka i Robotyka" },
-      { "value": "ISTQB", "label": "certyfikowany tester" },
-      { "value": "AI", "label": "w codziennej pracy" }
-    ]
-  },
-  "terminal": {
-    "title": "claude-code · validation-framework",
-    "lines": [
-      { "kind": "prompt", "text": "Dodaj test prądu utyku dla silnika rurowego" },
-      { "kind": "ai", "text": "Czytam sdk/domain/motor.py i konfigurację stanowiska…" },
-      { "kind": "ai", "text": "Plan: 1 fixture, 1 test, limity z config/bench.yaml" },
-      { "kind": "human", "text": "Weź czas stabilizacji 2 s z karty katalogowej, nie 1 s." },
-      { "kind": "ai", "text": "Poprawione. Najpierw piszę test, potem go uruchamiam…" },
-      { "kind": "ok", "text": "tests/test_motor_stall.py ✓ 6 passed in 41.2 s" },
-      { "kind": "human", "text": "Sprawdzone na stanowisku. Wypuszczamy." }
-    ],
-    "legendHuman": "ja",
-    "legendAi": "agent AI"
+  "start": {
+    "greeting": "Cześć, jestem",
+    "name": "Jarek",
+    "role": "Inżynier automatyzacji.",
+    "motto": "Wszystko zaczyna się od odrobiny lenistwa. Nudne zadanie to problem, a problem to szansa, żeby nauczyć się czegoś nowego. Odpowiedź prawie zawsze jest ta sama: zautomatyzuj to.",
+    "primaryCta": "Co robię po godzinach",
+    "secondaryCta": "Napisz do mnie",
+    "hint": "Najedź myszką na płytkę albo kliknij, żeby wysłać sygnał."
   },
   "about": {
     "eyebrow": "O mnie",
-    "title": "Automatyk, który lubi, kiedy wszystko jest jasne.",
+    "title": "Kilka słów o mnie.",
     "paragraphs": [
-      "Zaczynałem od sterowników PLC i robotów przemysłowych, potem projektowałem automatykę dla kolei, a dziś waliduję produkty smart home w Somfy. Wspólny mianownik? Lubię brać coś, co robi się ręcznie, i sprawiać, żeby maszyna robiła to niezawodnie.",
-      "Najlepiej czuję się tam, gdzie software spotyka hardware. Piszę SDK, które rozmawia z urządzeniem, framework, który je testuje, i dokumentację do obu – generowaną prosto z kodu, więc nigdy się nie starzeje.",
-      "Piszę kod, który łatwo się czyta. Bez sprytnych sztuczek i warstw, których nikt nie potrzebuje. Otwierasz mój plik i od razu widzisz, co robi i po co."
-    ]
-  },
-  "ai": {
-    "eyebrow": "Jak pracuję",
-    "title": "Ja i agenci AI – każdy robi to, w czym jest najlepszy.",
-    "lead": "Nie ukrywam, że używam AI. Używam go świadomie i według jasnych zasad. Agenci piszą sporo kodu. Ja decyduję, co powstaje, sprawdzam każdy wynik i biorę za niego odpowiedzialność.",
-    "steps": [
-      {
-        "owner": "human",
-        "title": "Definiuję problem",
-        "text": "Co testujemy, na jakim urządzeniu i co znaczy „zaliczone”? Ta część zostaje u mnie."
-      },
-      {
-        "owner": "ai",
-        "title": "Agenci planują i piszą szkic",
-        "text": "Claude Code zamienia cel w krótki plan i pisze pierwszą wersję – zaczynając od testów."
-      },
-      {
-        "owner": "human",
-        "title": "Sprawdzam i uruchamiam na sprzęcie",
-        "text": "Każda zmiana idzie przez pull request. Czytam ją, odpalam na stanowisku i poprawiam, co trzeba."
-      },
-      {
-        "owner": "ai",
-        "title": "Agenci dbają o porządek",
-        "text": "Dokumentacja, changelog i refaktory – nudne rzeczy są zrobione zawsze, a nie tylko czasami."
-      }
+      "Jestem inżynierem automatyzacji. Na co dzień pracuję w automatyce przemysłowej, ale automatyzuję w ogóle wszystko, co się da, nie tylko maszyny.",
+      "Pasjonuję się elektryką, elektroniką i tworzeniem oprogramowania. Przy oprogramowaniu nie kończy się dla mnie na samym kodzie. Projektuję architekturę, przygotowuję dokumentację i pilnuję szczegółów, żeby całość była przemyślana i czytelna.",
+      "Po pracy gram w piłkę i siedzę nad swoimi projektami. Rzadko sam, bo mój pies Milo zwykle jest gdzieś obok.",
+      "Czasem coś popsuję, czasem wyjdzie coś naprawdę przydatnego. Tak się rozwijam."
     ],
-    "ownerHuman": "Ja",
-    "ownerAi": "AI",
-    "note": "Ta strona powstała dokładnie w ten sposób – z Claude Code i moim własnym zestawem zasad dla niego."
+    "photosTitle": "Kilka zdjęć",
+    "previousPhoto": "Poprzednie zdjęcie",
+    "nextPhoto": "Następne zdjęcie",
+    "photos": {
+      "milo": "Ja i Milo",
+      "miloSofa": "Milo, prawdziwy szef w domu",
+      "graduation": "Dzień obrony",
+      "partner": "Z moją partnerką"
+    }
   },
-  "experience": {
-    "eyebrow": "Doświadczenie",
-    "title": "Gdzie pracowałem",
-    "items": [
-      {
-        "role": "Software Functional Validation Engineer",
-        "company": "Somfy",
-        "period": "2025 – teraz",
-        "points": [
-          "Buduję i rozwijam pythonowe frameworki do automatyzacji testów urządzeń smart home.",
-          "Prowadzę walidację silników rurowych przed wejściem na rynek.",
-          "Projektuję automatyczne scenariusze testowe i analizuję wyniki z zespołami produktowymi."
-        ]
-      },
-      {
-        "role": "Inżynier Automatyk",
-        "company": "E-Shield",
-        "period": "2024 – 2025",
-        "points": [
-          "Projektowałem instalacje elektryczne i układy sterowania dla projektów kolejowych.",
-          "Programowałem i uruchamiałem systemy sterowania PLC."
-        ]
-      },
-      {
-        "role": "Młodszy Inżynier Automatyk",
-        "company": "ACARS",
-        "period": "2022 – 2024",
-        "points": [
-          "Wdrażałem automatykę przemysłową i systemy sterowania procesami.",
-          "Programowałem sterowniki PLC i roboty przemysłowe."
-        ]
-      }
-    ],
-    "educationTitle": "Wykształcenie",
-    "education": "Magister inżynier Automatyki i Robotyki – Politechnika Krakowska",
-    "certificatesTitle": "Certyfikaty",
-    "certificates": ["ISTQB 4.0 Foundation", "SEP E (do 1 kV)", "UDT – podesty ruchome"]
+  "afterHours": {
+    "eyebrow": "Po godzinach",
+    "title": "Po pracy.",
+    "lead": "Po pracy gram w piłkę i siedzę nad swoimi projektami. Do tego sporo oglądam i słucham o AI.",
+    "football": {
+      "title": "Piłka nożna",
+      "lead": "Gram od dziecka i to już bardziej nawyk niż hobby. Jak robię przerwę, od razu to czuję: przybieram na wadze, spada mi odporność, jestem sztywny. Więc gram w klubie, w lidze firmowej, w szóstkach, a zimą na hali.",
+      "teams": [
+        {
+          "name": "MKS Radymno",
+          "note": "mój klub",
+          "url": ""
+        },
+        {
+          "name": "Biznes liga Somfy",
+          "note": "w drużynie firmowej",
+          "url": ""
+        },
+        {
+          "name": "NAFL",
+          "note": "liga szóstek",
+          "url": ""
+        },
+        {
+          "name": "Piłka halowa",
+          "note": "całą zimę",
+          "url": ""
+        }
+      ],
+      "profileLink": "Mój profil"
+    },
+    "lab": {
+      "title": "Lab",
+      "lead": "Tu sprawdzam różne pomysły: elektronikę, automatykę, kod. Niektóre stają się projektami, inne zostają eksperymentem.",
+      "experiment": "Eksperyment: płytka PCB w 3D (Three.js)",
+      "experimentHint": "rusz nad nią myszką"
+    },
+    "ai": {
+      "title": "AI",
+      "lead": "Jaram się AI. Na co dzień przyspiesza mi pracę, a po pracy oglądam filmy i słucham podcastów o tym, dokąd to wszystko idzie.",
+      "points": [
+        "Chodzę na spotkania społeczności AI.",
+        "W pracy buduję agenta, który pisze testy.",
+        "Wydaje mi się, że to mocno zmieni świat, więc wolę być w środku tej zmiany."
+      ]
+    }
   },
   "projects": {
-    "eyebrow": "Projekty",
-    "title": "Co zbudowałem i co właśnie buduję",
-    "workTitle": "W pracy",
-    "workNote": "Projekty firmowe – mogę opowiedzieć o podejściu, nie o kodzie.",
-    "labTitle": "W moim labie",
-    "labNote": "Projekty prywatne. Budowane otwarcie, razem z agentami AI.",
     "status": {
       "done": "Gotowe",
       "inProgress": "W trakcie",
       "planned": "W planach"
     },
     "items": {
-      "ioHomecontrol": {
-        "title": "Framework walidacji io-homecontrol",
-        "description": "Pythonowy framework, który symuluje urządzenia i protokoły radiowe – testy, które kiedyś robiło się ręcznie, teraz lecą same."
+      "homeAssistant": {
+        "title": "Home Assistant",
+        "description": ""
       },
-      "hwSensitivity": {
-        "title": "Automatyzacja testów czułości sprzętu",
-        "description": "Zautomatyzowane pomiary czułości na prawdziwym sprzęcie w Pythonie i pytest – powtarzalnie i szybko."
+      "tiaMcp": {
+        "title": "Serwer MCP dla TIA Portal",
+        "description": ""
       },
-      "evbBdd": {
-        "title": "Framework walidacji EVB",
-        "description": "Współtworzyłem framework BDD (Python + Behave) do walidacji płytek ewaluacyjnych."
-      },
-      "motorValidation": {
-        "title": "Walidacja silników rurowych",
-        "description": "Ręczna i automatyczna walidacja silników przed wejściem na rynek. Prowadzę ten obszar."
+      "plcTesting": {
+        "title": "Testy kodu PLC w pytest",
+        "description": ""
       },
       "homeLabSdk": {
         "title": "home-lab SDK",
-        "description": "Moje własne SDK do urządzeń w domowym labie: drivery, protokoły i modele urządzeń w czystych warstwach."
-      },
-      "homeAutomation": {
-        "title": "Automatyzacja domu",
-        "description": "Home Assistant na thin kliencie, sterowany moim SDK i agentami AI. Cel: dom, który ogarnia się sam."
+        "description": ""
       },
       "levitatingLamp": {
         "title": "Lewitująca lampka",
-        "description": "Lampka unosząca się w polu magnetycznym. Elektronika, pętla regulacji i obudowa z drukarki 3D."
+        "description": ""
+      },
+      "ioHomecontrol": {
+        "title": "Framework walidacji io-homecontrol",
+        "description": ""
+      },
+      "hwSensitivity": {
+        "title": "Automatyzacja testów czułości sprzętu",
+        "description": ""
+      },
+      "evbBdd": {
+        "title": "Framework walidacji płytek EVB",
+        "description": ""
+      },
+      "motorValidation": {
+        "title": "Walidacja silników rurowych",
+        "description": ""
       }
     }
   },
-  "skills": {
-    "eyebrow": "Narzędzia",
-    "title": "Z czym pracuję",
-    "groups": {
-      "testing": "Testy i walidacja",
-      "hardware": "Sprzęt i automatyka",
-      "software": "Oprogramowanie",
-      "ai": "Narzędzia AI"
-    }
+  "portfolio": {
+    "eyebrow": "Portfolio",
+    "title": "Gdzie pracowałem i z czym pracuję.",
+    "jobsTitle": "Praca",
+    "jobs": [
+      {
+        "role": "Inżynier automatyk",
+        "company": "Somfy",
+        "period": "grudzień 2026 – teraz",
+        "points": [
+          "Dział procesu, blisko produkcji silników elektrycznych.",
+          "Dalej pomagam w laboratorium walidacyjnym: buduję agenta AI, który pisze testy, i framework do testów automatycznych."
+        ]
+      },
+      {
+        "role": "Inżynier ds. walidacji oprogramowania",
+        "company": "Somfy",
+        "period": "luty 2025 – listopad 2026",
+        "points": [
+          "Testy produktów, ręczne i automatyczne.",
+          "Walidacja urządzeń inteligentnego domu i silników rurowych."
+        ]
+      },
+      {
+        "role": "Inżynier automatyk",
+        "company": "E-Shield",
+        "period": "2024 – 2025",
+        "points": [
+          "Projektowanie elektryki i układów sterowania dla kolei.",
+          "Programowanie i uruchamianie systemów sterowania PLC."
+        ]
+      },
+      {
+        "role": "Młodszy inżynier automatyk",
+        "company": "ACARS",
+        "period": "2022 – 2024",
+        "points": [
+          "Pierwszy prawdziwy sprzęt: mały robot KUKA i paletyzacja szklanych butelek do skrzynek zwrotnych.",
+          "Pierwsza samodzielnie okablowana szafa i integracja PLC z robotem i resztą urządzeń.",
+          "Programowanie sterowników PLC i robotów przemysłowych."
+        ]
+      }
+    ],
+    "educationTitle": "Wykształcenie",
+    "education": [
+      "Magister inżynier Automatyki i Robotyki, Politechnika Krakowska",
+      "Technikum w Przemyślu, kierunek teleinformatyk"
+    ],
+    "certificatesTitle": "Certyfikaty",
+    "certificates": ["ISTQB 4.0 Foundation", "SEP E (do 1 kV)", "UDT na podesty ruchome"],
+    "toolboxTitle": "Narzędzia",
+    "toolbox": {
+      "automation": {
+        "title": "Automatyka",
+        "items": ["PLC", "Siemens TIA Portal", "Roboty przemysłowe", "Projektowanie elektryki"]
+      },
+      "software": {
+        "title": "Oprogramowanie",
+        "items": ["Python", "TypeScript", "React", "Go", "PowerShell", "Lua", "Docker", "Git"]
+      },
+      "testing": {
+        "title": "Testy",
+        "items": ["pytest", "Behave / BDD", "ISTQB", "Jenkins"]
+      },
+      "ai": {
+        "title": "AI",
+        "items": ["Claude Code", "Agenci AI"]
+      }
+    },
+    "projectsTitle": "Projekty"
   },
   "contact": {
     "eyebrow": "Kontakt",
-    "title": "Masz projekt albo rolę dla mnie? Porozmawiajmy.",
-    "lead": "Chętnie pomogę przy automatyzacji testów, walidacji sprzętu albo narzędziach w Pythonie. Mojego maila i telefonu nie ma publicznie – zostaw swój adres, a odezwę się, zwykle w ciągu doby.",
+    "title": "Napisz do mnie.",
+    "lead": "Masz projekt albo pytanie? Zostaw e-mail i kilka słów, odpiszę zwykle w ciągu doby. Maila i telefonu nie podaję publicznie.",
     "emailLabel": "Twój e-mail",
     "emailPlaceholder": "ty@firma.pl",
     "messageLabel": "W jakiej sprawie? (opcjonalnie)",
-    "messagePlaceholder": "Cześć Jarek, szukamy kogoś, kto…",
+    "messagePlaceholder": "Cześć Jarek, …",
     "submit": "Wyślij",
     "sending": "Wysyłam…",
     "success": "Dzięki! Wiadomość już leci. Odpiszę na adres, który podałeś.",
@@ -182,7 +217,7 @@
     "or": "Albo znajdziesz mnie tu:"
   },
   "footer": {
-    "builtWith": "Zbudowane w Vite, React i Claude Code.",
-    "rights": "Jarosław Stysiał"
+    "rights": "Jarosław Stysiał",
+    "builtWith": "Zbudowane w Vite i React."
   }
 }

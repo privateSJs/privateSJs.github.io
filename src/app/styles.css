@@ -46,6 +46,47 @@
   }
 }
 
+/* Page transitions (View Transitions API). The header stays still, the page content
+   fades out upwards and the new page slides in from below. */
+.site-header {
+  view-transition-name: site-header;
+}
+
+.page {
+  view-transition-name: page;
+}
+
+::view-transition-old(page) {
+  animation: page-out 0.25s ease-in both;
+}
+
+::view-transition-new(page) {
+  animation: page-in 0.45s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes page-out {
+  to {
+    opacity: 0;
+    transform: translateY(-16px);
+    filter: blur(4px);
+  }
+}
+
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+    filter: blur(6px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-old(page),
+  ::view-transition-new(page) {
+    animation: none;
+  }
+}
+
 /* Oscilloscope-style grid used behind the hero */
 .scope-grid {
   background-image:
